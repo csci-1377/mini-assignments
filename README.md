@@ -7,6 +7,6 @@ The Notation and Programming lectures have shown you different ways that softwar
 The mini-assignments are:
 
 - `apl`: using APL to do computation and to reason mathematically.
-- `spreadsheet`: using advanced features of Excel to debug spreadsheet errors and implement reusable formulas.
+- `spreadsheet`: using advanced features of Excel to debug spreadsheet errors and implement reusable formulas. This is a Notion document, and can be found [here](https://endurable-diamond-2fc.notion.site/Mini-Assignment-Spreadsheets-407ef3d12c95808ea8b0e3d5777f6097?pvs=74).
 - `notebook`: using Jupyter's widget framework to implement interactive graphs within a notebook.
 - `ide`: using Glamorous Toolkit to build contextual views of program objects.
