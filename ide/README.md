@@ -13,7 +13,7 @@ Run `uv --version` in a terminal. If you installed uv for A1 or A4, you can use 
 1. Click ☰ on the top right corner → Knowledge bases → New database.
 ![alt text](image-2.png)
 ![alt text](image-4.png)
-2. Select the unzipped assignment folder (`assignments/ide-mini/student` in the course repository).
+2. Select the unzipped assignment folder (`ide` in the course repository).
 3. **Mini-assignment (IDE)** should now appear. Click it to open the assignment.
 
 ## Troubleshooting
