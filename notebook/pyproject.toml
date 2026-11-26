@@ -1,0 +1,21 @@
+[project]
+name = "mini-assignment-ipywidgets"
+version = "0.1.0"
+description = "Mini Assignment: What socioeconomic factors affect grades?"
+readme = "README.md"
+requires-python = "==3.13.5"
+dependencies = [
+    "bqplot>=0.13.1",
+    "ipywidgets>=8.1.9",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.0",
+    "numpy>=2.4.1",
+    "pandas>=2.3.3",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.22,<0.10.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false
