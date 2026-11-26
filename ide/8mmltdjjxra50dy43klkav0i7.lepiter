@@ -151,7 +151,7 @@
 				"paragraphStyle" : {
 					"__type" : "textStyle"
 				},
-				"string" : "## Saving your work\n\nWhenever you edit a Python file, click the checkmark (✓) in the lower-left corner of the editor to save your changes, or press ⌘S on Mac or Ctrl+S on Windows or Linux. Save the file before you run the example again!\nEach time you quit GT, choose **Save and Quit** when prompted. When you’re ready to submit, zip the entire assignment folder and upload the ZIP so your handout and Python files are submitted together."
+				"string" : "## Saving your work\n\nWhenever you edit a Python file, click the checkmark (✓) in the lower-left corner of the editor to save your changes, or press ⌘S on Mac or Ctrl+S on Windows or Linux. Save the file before you run the example again!\nEach time you quit GT, choose **Save and Quit** when prompted. When you’re ready to submit, zip the entire assignment folder and upload the ZIP to [Gradescope](https://www.gradescope.com/courses/1379030/assignments/9121505) so your written answers and Python files are submitted together."
 			},
 			{
 				"__type" : "textSnippet",

@@ -21,3 +21,7 @@ Run `uv --version` in a terminal. If you installed uv for A1 or A4, you can use 
 - **Python didn't start in GT?** The assignment uses Python 3.11 or 3.12. To check for setup errors, open a terminal in the student assignment folder and run `uv sync --locked`. If it succeeds, try the snippet again. If it fails, send the error message to a TA.
 - **Only part of the snippet ran?** GT runs only the selected text. Clear the selection and inspect again.
 - **Still seeing an old result?** Save the `.py` file and rerun the whole snippet that reloads it. If that doesn’t help, choose **Save and Quit**, then reopen GT and try again.
+
+## Submission
+
+Zip the entire assignment folder and upload the ZIP to [Gradescope](https://www.gradescope.com/courses/1379030/assignments/9121505).
